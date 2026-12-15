@@ -1,0 +1,1 @@
+import React from "react";export default function Navbar({go,role,logout}){return <header><strong>ShopAgent AI</strong><nav>{["Home","Products","Cart","Wishlist","Checkout","Dashboard","Advanced",...(!role?["Login","Register"]:[])].map(x=><button key={x} onClick={()=>go(x)}>{x}</button>)}{role&&<button onClick={logout}>Logout</button>}</nav></header>}

@@ -1,0 +1,1 @@
+import React from "react";import ProductCard from "../components/ProductCard";export default function Products({products,...props}){return <div className="grid">{products.map(p=><ProductCard key={p.id} p={p} {...props}/>)}</div>}

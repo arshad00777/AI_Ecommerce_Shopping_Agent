@@ -1,0 +1,1 @@
+import React,{useState} from "react";import AIChatbot from "../components/AIChatbot";import Products from "./Products";export default function Home(props){const [r,R]=useState(null);return <><AIChatbot {...props} setResults={R}/><Products {...props} products={r||props.products}/></>}

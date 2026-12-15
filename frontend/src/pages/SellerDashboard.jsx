@@ -1,0 +1,1 @@
+import React from "react";import Dashboard from "./CustomerDashboard";export default function SellerDashboard(props){return <Dashboard {...props}/>}

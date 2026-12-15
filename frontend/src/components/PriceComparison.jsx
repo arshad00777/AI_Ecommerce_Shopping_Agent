@@ -1,0 +1,1 @@
+import React from "react";export default function PriceComparison({p,run,api,notify}){return <button onClick={()=>run(async()=>notify(JSON.stringify(await api("advanced/offers/"+p.id))))}>Compare prices</button>}
